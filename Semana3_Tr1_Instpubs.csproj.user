@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Views\Autores - Títulos\frm_guar_edi_autor_titulo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Autores - Títulos\frm_lista_autores_titulos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Autores\frm_guar_edi_autor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Autores\frm_lista_autores.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Dasboard\frm_dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Descuentos\frm_guar_edi_descuento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Descuentos\frm_lista_descuentos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Editoriales\frm_guar_edi_editorial.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Editoriales\frm_lista_editoriales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Empleados\frm_guar_edi_empleado.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Empleados\frm_lista_empleados.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\frm_login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Informacion_Editoriales\frm_guar_edi_info_edit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Informacion_Editoriales\frm_lista_info_editorial.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Puestos_Trabajos\frm_guar_edi_pues_trabajo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Puestos_Trabajos\frm_pues_trabajos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Regalias\frm_guar_edi_regalia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Regalias\frm_lista_regalias.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Titulos\frm_guar_edi_titulo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Titulos\frm_lista_titulos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Tiendas\frm_guar_edi_tienda.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Tiendas\frm_lista_tiendas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Ventas\frm_guar_edi_venta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Ventas\frm_lista_ventas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

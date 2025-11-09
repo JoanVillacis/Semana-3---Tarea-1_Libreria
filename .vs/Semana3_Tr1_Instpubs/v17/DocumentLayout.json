@@ -1,0 +1,120 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 3\\Tarea\\Semana3_Tr1_Instpubs\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5D65E695-6DC9-4214-AC53-39793B538B1F}|Semana3_Tr1_Instpubs.csproj|c:\\users\\usuario\\source\\repos\\clase poo ii\\semana 3\\tarea\\semana3_tr1_instpubs\\views\\frm_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D65E695-6DC9-4214-AC53-39793B538B1F}|Semana3_Tr1_Instpubs.csproj|solutionrelative:views\\frm_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D65E695-6DC9-4214-AC53-39793B538B1F}|Semana3_Tr1_Instpubs.csproj|c:\\users\\usuario\\source\\repos\\clase poo ii\\semana 3\\tarea\\semana3_tr1_instpubs\\views\\frm_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5D65E695-6DC9-4214-AC53-39793B538B1F}|Semana3_Tr1_Instpubs.csproj|solutionrelative:views\\frm_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D65E695-6DC9-4214-AC53-39793B538B1F}|Semana3_Tr1_Instpubs.csproj|c:\\users\\usuario\\source\\repos\\clase poo ii\\semana 3\\tarea\\semana3_tr1_instpubs\\views\\tiendas\\frm_guar_edi_tienda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5D65E695-6DC9-4214-AC53-39793B538B1F}|Semana3_Tr1_Instpubs.csproj|solutionrelative:views\\tiendas\\frm_guar_edi_tienda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D65E695-6DC9-4214-AC53-39793B538B1F}|Semana3_Tr1_Instpubs.csproj|c:\\users\\usuario\\source\\repos\\clase poo ii\\semana 3\\tarea\\semana3_tr1_instpubs\\models\\usuario_model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D65E695-6DC9-4214-AC53-39793B538B1F}|Semana3_Tr1_Instpubs.csproj|solutionrelative:models\\usuario_model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D65E695-6DC9-4214-AC53-39793B538B1F}|Semana3_Tr1_Instpubs.csproj|c:\\users\\usuario\\source\\repos\\clase poo ii\\semana 3\\tarea\\semana3_tr1_instpubs\\controller\\usuario_controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D65E695-6DC9-4214-AC53-39793B538B1F}|Semana3_Tr1_Instpubs.csproj|solutionrelative:controller\\usuario_controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D65E695-6DC9-4214-AC53-39793B538B1F}|Semana3_Tr1_Instpubs.csproj|c:\\users\\usuario\\source\\repos\\clase poo ii\\semana 3\\tarea\\semana3_tr1_instpubs\\config\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D65E695-6DC9-4214-AC53-39793B538B1F}|Semana3_Tr1_Instpubs.csproj|solutionrelative:config\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frm_guar_edi_tienda.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 3\\Tarea\\Semana3_Tr1_Instpubs\\Views\\Tiendas\\frm_guar_edi_tienda.cs",
+              "RelativeDocumentMoniker": "Views\\Tiendas\\frm_guar_edi_tienda.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 3\\Tarea\\Semana3_Tr1_Instpubs\\Views\\Tiendas\\frm_guar_edi_tienda.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Views\\Tiendas\\frm_guar_edi_tienda.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T03:47:18.673Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frm_login.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 3\\Tarea\\Semana3_Tr1_Instpubs\\Views\\frm_login.cs",
+              "RelativeDocumentMoniker": "Views\\frm_login.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 3\\Tarea\\Semana3_Tr1_Instpubs\\Views\\frm_login.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Views\\frm_login.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T03:46:57.514Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frm_login.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 3\\Tarea\\Semana3_Tr1_Instpubs\\Views\\frm_login.cs",
+              "RelativeDocumentMoniker": "Views\\frm_login.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 3\\Tarea\\Semana3_Tr1_Instpubs\\Views\\frm_login.cs",
+              "RelativeToolTip": "Views\\frm_login.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAqwD0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T03:39:34.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Usuario_Controller.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 3\\Tarea\\Semana3_Tr1_Instpubs\\Controller\\Usuario_Controller.cs",
+              "RelativeDocumentMoniker": "Controller\\Usuario_Controller.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 3\\Tarea\\Semana3_Tr1_Instpubs\\Controller\\Usuario_Controller.cs",
+              "RelativeToolTip": "Controller\\Usuario_Controller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T03:34:39.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Usuario_Model.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 3\\Tarea\\Semana3_Tr1_Instpubs\\Models\\Usuario_Model.cs",
+              "RelativeDocumentMoniker": "Models\\Usuario_Model.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 3\\Tarea\\Semana3_Tr1_Instpubs\\Models\\Usuario_Model.cs",
+              "RelativeToolTip": "Models\\Usuario_Model.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T03:33:40.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "conexion.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 3\\Tarea\\Semana3_Tr1_Instpubs\\Config\\conexion.cs",
+              "RelativeDocumentMoniker": "Config\\conexion.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 3\\Tarea\\Semana3_Tr1_Instpubs\\Config\\conexion.cs",
+              "RelativeToolTip": "Config\\conexion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T03:24:31.636Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
